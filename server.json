@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.alexsho/litodds",
+  "title": "Litodds",
+  "description": "Litodds MCP for Standard & Pro plans: monitor Kalshi & Polymarket bots, P&L, trades and markets.",
+  "websiteUrl": "https://litodds.com/plugin",
+  "repository": {
+    "url": "https://github.com/alexsho/litodds-mcp-plugin",
+    "source": "github",
+    "id": "1506584747"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://litodds.com/mcp"
+    }
+  ]
+}
