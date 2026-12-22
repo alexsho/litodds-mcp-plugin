@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "litodds": {
+      "type": "http",
+      "url": "https://litodds.com/mcp"
+    }
+  }
+}

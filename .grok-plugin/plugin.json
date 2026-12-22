@@ -1,0 +1,23 @@
+{
+  "name": "litodds",
+  "version": "1.0.0",
+  "description": "Connect your AI assistant to your Litodds account (Standard & Pro plans) via the official Litodds MCP server at https://litodds.com/mcp. Check live/paper bot status, daily P&L, trade history, and live market prices, or stop/start bots with server-enforced two-step confirmation.",
+  "author": {
+    "name": "Shoham Capital LLC",
+    "url": "https://litodds.com"
+  },
+  "homepage": "https://litodds.com/plugin",
+  "license": "Proprietary",
+  "domains": [
+    "litodds.com"
+  ],
+  "keywords": [
+    "litodds",
+    "litodds mcp",
+    "litodds plugin",
+    "litodds bots"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
