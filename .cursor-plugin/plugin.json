@@ -1,0 +1,34 @@
+{
+  "name": "litodds",
+  "displayName": "Litodds",
+  "version": "1.0.0",
+  "description": "Monitor and control your Litodds Kalshi & Polymarket trading bots from Cursor: bot status, daily P&L, trade history, live market prices, and safe stop/start controls (Standard & Pro plans).",
+  "author": {
+    "name": "Shoham Capital LLC",
+    "email": "contact@litodds.com"
+  },
+  "publisher": "Shoham Capital LLC",
+  "homepage": "https://litodds.com/plugin",
+  "repository": "https://github.com/alexsho/litodds-mcp-plugin",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "litodds",
+    "kalshi",
+    "polymarket",
+    "prediction markets",
+    "trading bots",
+    "trading",
+    "p&l",
+    "mcp",
+    "ai assistant"
+  ],
+  "category": "integrations",
+  "tags": [
+    "trading",
+    "finance",
+    "prediction-markets",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

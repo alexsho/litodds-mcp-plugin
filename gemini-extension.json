@@ -1,0 +1,11 @@
+{
+  "name": "litodds",
+  "version": "1.0.0",
+  "description": "Connect Gemini to your Litodds account (Standard & Pro) to monitor Kalshi & Polymarket trading bots, daily P&L, trade history and live market prices, and stop or start bots with confirmation.",
+  "mcpServers": {
+    "litodds": {
+      "httpUrl": "https://litodds.com/mcp",
+      "description": "Official Litodds MCP server (OAuth 2.1 sign-in; Standard & Pro plans)."
+    }
+  }
+}
